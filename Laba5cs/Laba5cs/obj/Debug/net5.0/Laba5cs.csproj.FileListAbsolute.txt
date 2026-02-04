@@ -1,0 +1,16 @@
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\Laba5cs.exe
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\Laba5cs.deps.json
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\Laba5cs.runtimeconfig.json
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\Laba5cs.runtimeconfig.dev.json
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\Laba5cs.dll
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\ref\Laba5cs.dll
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\bin\Debug\net5.0\Laba5cs.pdb
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.AssemblyInfoInputs.cache
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.AssemblyInfo.cs
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.csproj.CoreCompileInputs.cache
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.dll
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\ref\Laba5cs.dll
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.pdb
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.genruntimeconfig.cache
+C:\Users\DIT_07_221\source\repos\Laba5\Laba5cs\Laba5cs\obj\Debug\net5.0\Laba5cs.csproj.AssemblyReference.cache
